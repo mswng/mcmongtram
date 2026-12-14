@@ -1,4 +1,4 @@
-# Website portfolio cá nhân (React + TypeScript + Vite + Tailwind + Framer Motion) — bản tiếng Việt
+# Website portfolio cá nhân (React + TypeScript + Vite + Tailwind + Framer Motion)
 
     npm install
     npm run dev      # chạy thử
